@@ -77,6 +77,7 @@
 
 ### Mechanical and Electrical
 
+* [Benchwright](https://github.com/ungabungamd-pixel/benchwright) - A hardware project designer that turns a one-sentence request into a buildable design with in-stock parts and prices, CadQuery CAD (STEP/STL), wiring, firmware and a build book, using a local language model for planning and cited engineering calculators for every value.
 * [Elmer](https://github.com/ElmerCSC/elmerfem) - A software suite for running finite element method simulations.
 * [FreeCAD](https://www.freecad.org/) - A mechanical computer-aided design program for designing 3D parametric parts.
 * [Jumpstarter](https://github.com/jumpstarter-dev/jumpstarter) - Open source hardware-in-the-loop testing framework for automated testing on real and virtual hardware with CI/CD integration.
