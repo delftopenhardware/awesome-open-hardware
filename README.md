@@ -57,6 +57,7 @@
 * [nRF52840 ProMicro](https://github.com/sasodoma/nrf52840-promicro) - A Nordic nRF52840-based development board in the form factor of the Arduino Pro Micro.
 * [OpenMV](https://github.com/openmv/openmv) - Low-cost machine vision platform.
 * [pic0rick](https://github.com/kelu124/pic0rick/) - A Raspberry Pi Pico platform for pulse-echo ultrasound imaging hardware.
+* [ISNO Super](https://github.com/Isno-Open/OpenSuperRF) - ESP32-S3 sub-GHz radio board with two CC1101 transceivers (433 and 868 MHz), Qwiic and mikroBUS expansion.
 
 ### Scientific Instruments
 
