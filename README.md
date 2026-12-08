@@ -77,6 +77,7 @@
 
 ### Mechanical and Electrical
 
+* [Almighty STL Tools](https://github.com/founden-bot/almighty-stl-tools) - Zero-dependency TypeScript library for client-side STL mesh repair, flat-capped plane splitting, signed volume measurement, merging, and scaling.
 * [Elmer](https://github.com/ElmerCSC/elmerfem) - A software suite for running finite element method simulations.
 * [FreeCAD](https://www.freecad.org/) - A mechanical computer-aided design program for designing 3D parametric parts.
 * [Jumpstarter](https://github.com/jumpstarter-dev/jumpstarter) - Open source hardware-in-the-loop testing framework for automated testing on real and virtual hardware with CI/CD integration.
