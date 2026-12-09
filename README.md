@@ -61,6 +61,7 @@
 ### Scientific Instruments
 
 * [Biohack Academy](https://assets.waag.org/biohackacademy) - Biotechnological hardware such as an incubator, thermocycler, centrifuge, microscope, etc.
+* [ESP32 ACIR Meter](https://github.com/daniil43ru/esp32-acir-meter) - Open-hardware AC internal-resistance meter for 18650/21700 cells: Kelvin four-wire sensing and lock-in detection on an ESP32, ~0.98 mOhm per ADC LSB. Design stage, hardware verification wanted.
 * [GaudiLab](http://www.gaudi.ch/GaudiLabs/?page_id=19) - Hardware projects for biology laboratories.
 * [HackRF Pro](https://github.com/greatscottgadgets/hackrf-pro) - Upgraded version of the [HackRF One](https://github.com/greatscottgadgets/hackrf), a low-cost software-defined radio.
 * [LibreVNA](https://github.com/jankae/LibreVNA) - A vector network analyzer capable of measurements up to 6 GHz.
@@ -71,7 +72,7 @@
 * [OpenSPIM](https://openspim.org/) - Open-access platform for three-dimensional (3D) microscopy.
 * [openUC2](https://github.com/openUC2/UC2-GIT) - Modular microscopy toolbox.
 * [SafeCast](https://safecast.org/) - Environmental measurements for the public domain.
- * [ESP32 ACIR Meter](https://github.com/daniil43ru/esp32-acir-meter) - Open-hardware AC internal-resistance meter for 18650/21700 cells: Kelvin four-wire sensing and lock-in detection on an ESP32, ~0.98 mOhm per ADC LSB. Design stage, hardware verification wanted.
+* [ThunderScope](https://github.com/EEVengers/ThunderScope) - A four-channel 1GSPS oscilloscope. Connects to a computer through Thunderbolt or PCIe.
 
 ## Design Tools
 
