@@ -134,19 +134,20 @@
 
 ## Platforms
 
-* [Open Hardware Repository](https://ohwr.org/about) - For electronics designers at experimental physics facilities to collaborate on open hardware designs.
-* [Open Hardware Observatory](https://en.oho.wiki/wiki/Home) - Free blueprints for sustainable open hardware.
-* [Instructables](https://www.instructables.com/circuits/projects) - Instructables is a place that lets you explore, document, and share your creations.
+* [BoardRepo](https://boardrepo.com) - Share KiCad and Altium projects as a link, with schematics, PCB views, BOM, and gerbers rendered in the browser.
+* [Crowd Supply](https://www.crowdsupply.com) - Purchase crowdfunded open hardware devices.
 * [Hackaday.io](https://hackaday.io/) - Hackaday.io is the world's largest collaborative hardware development community.
 * [Hackster.io](https://www.hackster.io/about) - Connecting developers where exploring tomorrow starts today.
+* [ICBOMS](https://icboms.com) - Open electronic component search engine, BOM management platform, and semiconductor distribution database.
+* [Instructables](https://www.instructables.com/circuits/projects) - Instructables is a place that lets you explore, document, and share your creations.
+* [Kitspace.org](https://kitspace.org) - A place to build and share electronics projects.
+* [Open Hardware Observatory](https://en.oho.wiki/wiki/Home) - Free blueprints for sustainable open hardware.
+* [Open Hardware Repository](https://ohwr.org/about) - For electronics designers at experimental physics facilities to collaborate on open hardware designs.
 * [Openhardware.io](https://www.openhardware.io/about) - Tracking amazing open hardware projects.
 * [Openhardware.science](https://openhardware.science/) - Make open science hardware ubiquitous by 2025.
 * [Openlifescience](https://openlifesci.org/) - Program to make Open Science ambassadors in research.
-* [Thingiverse](https://www.thingiverse.com/) - A platform for sharing and contributing to design hardware for 3D printing, laser cutting and CNC milling.
-* [Kitspace.org](https://kitspace.org) - A place to build and share electronics projects. 
-* [BoardRepo](https://boardrepo.com) - Share KiCad and Altium projects as a link, with schematics, PCB views, BOM, and gerbers rendered in the browser.
-* [ICBOMS](https://icboms.com) - Open electronic component search engine, BOM management platform, and semiconductor distribution database.
 * [RoboPartPicker](https://robopartpicker.com) - Compiles bills of materials from open robotics projects and tracks parts sourcing, keeping unresolved and unpriced lines visible instead of dropping them.
+* [Thingiverse](https://www.thingiverse.com/) - A platform for sharing and contributing to design hardware for 3D printing, laser cutting and CNC milling.
 
 ## Podcasts
 
