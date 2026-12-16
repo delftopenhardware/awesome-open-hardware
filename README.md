@@ -179,6 +179,7 @@
 * [The Journal of Open Hardware](https://openhardware.metajnl.com/) - (JOH) is a peer reviewed open access publication for open hardware research and development.
 * [OSHWA Certification](https://certification.oshwa.org/) - Provides an easy and straightforward way for producers to indicate that their products meet a uniform and well-defined standard for open-source compliance.
 * [HardwareX Journal](https://www.journals.elsevier.com/hardwarex) - An open-access scientific hardware journal.
+* [Robot Joint Housing GD&T and DFM Guide](https://github.com/everoyalprecision/robot-joint-housing-gdt-dfm-guide) - Open CC-BY-4.0 mechanical engineering reference for bearing-bore datum schemes, secondary CNC finish stock, and inspection checklists.
 
 ## Related Awesome
 
