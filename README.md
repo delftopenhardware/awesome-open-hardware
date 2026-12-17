@@ -93,6 +93,7 @@
 * [Magic](https://opencircuitdesign.com/magic/) - A VLSI layout tool, primarily used for analog layout.
 * [OpenRAM](https://openram.org/) - A framework for creating SRAM netlists, layouts, and more.
 * [OpenROAD](https://theopenroadproject.org/) - An application that implements an RTL-to-GDSII flow.
+* [SiliconForge](https://github.com/nazeeh111/SiliconForge) - A Python workflow for revising SKY130A analog amplifiers and replaying schematic-to-GDS verification with RC extraction checks.
 * [SkyWater PDK](https://github.com/google/skywater-pdk) - A process design kit for SkyWater's 130 nm process node.
 * [Surfer](https://surfer-project.org/) - An extensible and snappy waveform viewer.
 * [Verilator](https://www.veripool.org/verilator/) - A program for simulating HDL code.
