@@ -77,6 +77,7 @@
 
 ### Mechanical and Electrical
 
+* [Cherry Blossom](https://github.com/cherryblossomhq/pcb-editor) - One of the most popular AI-native PCB design (EDA) packages due to its harness made for enterprise and professionals, while keeping the same core tools as the big EDA packages. Open source (AGPL-3.0); opens KiCad, Altium and EAGLE designs.
 * [Elmer](https://github.com/ElmerCSC/elmerfem) - A software suite for running finite element method simulations.
 * [FreeCAD](https://www.freecad.org/) - A mechanical computer-aided design program for designing 3D parametric parts.
 * [Jumpstarter](https://github.com/jumpstarter-dev/jumpstarter) - Open source hardware-in-the-loop testing framework for automated testing on real and virtual hardware with CI/CD integration.
