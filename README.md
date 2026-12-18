@@ -80,6 +80,7 @@
 * [Elmer](https://github.com/ElmerCSC/elmerfem) - A software suite for running finite element method simulations.
 * [FreeCAD](https://www.freecad.org/) - A mechanical computer-aided design program for designing 3D parametric parts.
 * [Jumpstarter](https://github.com/jumpstarter-dev/jumpstarter) - Open source hardware-in-the-loop testing framework for automated testing on real and virtual hardware with CI/CD integration.
+* [Kelvin](https://github.com/hridaya423/kelvin) - A PCB design suite written in Rust that opens and saves KiCad 10 projects, with schematic, board, 3D, Gerber, footprint and symbol editors in one window.
 * [KiCad](https://www.kicad.org/) - An electronic design automation program for designing printed circuit boards.
 * [KiCad StepUp](https://github.com/easyw/kicadStepUpMod) - A mechanical collaboration tool for moving projects between KiCad and FreeCAD.
 * [mesh2cad](https://github.com/emirmrkaljevic/mesh2cad) - A command line tool that converts STL meshes of simple mechanical parts into STEP files and editable parametric CadQuery, OpenSCAD, and FreeCAD scripts.
