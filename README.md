@@ -85,6 +85,7 @@
 * [mesh2cad](https://github.com/emirmrkaljevic/mesh2cad) - A command line tool that converts STL meshes of simple mechanical parts into STEP files and editable parametric CadQuery, OpenSCAD, and FreeCAD scripts.
 * [Ngspice](https://ngspice.sourceforge.io/download.html) - A mixed-signal electronic circuit simulator.
 * [PCB TraceMill](https://github.com/aazriel/pcbtracemill) - A program for milling printed circuit boards on a hobby CNC router, turning Gerber and drill files into G-code with a 3D preview and auto-levelling.
+* [PartSpec](https://partspec.dev/) - A free catalog of 13,635 STEP CAD models and 80 parametric generators for fasteners, bearings, extrusions, motors, connectors, and electronics, with mounting datums and SPDX license tags over web, REST, and MCP.
 
 ### Integrated Circuit
 
