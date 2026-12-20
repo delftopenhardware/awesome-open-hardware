@@ -97,6 +97,7 @@
 * [Surfer](https://surfer-project.org/) - An extensible and snappy waveform viewer.
 * [Verilator](https://www.veripool.org/verilator/) - A program for simulating HDL code.
 * [Yosys](https://yosyshq.net/yosys/) - A framework for RTL synthesis.
+* [WireWitness](https://github.com/nazeeh111/WireWitness) - A tool that finds the cheapest set of FPGA probes able to detect a failure in RTL and generates a synthesizable trigger, or proves the chosen probes cannot.
 
 ## Talks
 
