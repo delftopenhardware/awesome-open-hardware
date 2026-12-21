@@ -86,6 +86,8 @@
 * [Ngspice](https://ngspice.sourceforge.io/download.html) - A mixed-signal electronic circuit simulator.
 * [PCB TraceMill](https://github.com/aazriel/pcbtracemill) - A program for milling printed circuit boards on a hobby CNC router, turning Gerber and drill files into G-code with a 3D preview and auto-levelling.
 
+* [OXXRING Open Sealing Engineering Suite](https://github.com/oxxring) - MIT-licensed open-source mechanical sealing toolkit (5 zero-dependency PyPI calculators for AS568/ISO 3601 gland DXF export, caliper size reverse-lookup, extrusion clearance, and thermal groove-fill, plus 30 OpenCASCADE `.STEP`/`.STL` CAD models and CERN Zenodo archived datasets).
+
 ### Integrated Circuit
 
 * [KLayout](https://www.klayout.de/) - A tool for viewing and editing integrated circuit layouts.
