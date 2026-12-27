@@ -85,6 +85,7 @@
 * [mesh2cad](https://github.com/emirmrkaljevic/mesh2cad) - A command line tool that converts STL meshes of simple mechanical parts into STEP files and editable parametric CadQuery, OpenSCAD, and FreeCAD scripts.
 * [Ngspice](https://ngspice.sourceforge.io/download.html) - A mixed-signal electronic circuit simulator.
 * [PCB TraceMill](https://github.com/aazriel/pcbtracemill) - A program for milling printed circuit boards on a hobby CNC router, turning Gerber and drill files into G-code with a 3D preview and auto-levelling.
+* [Calligraphy EDA Open PCB Benchmark](https://github.com/calligraphysystems-admin/open-pcb-routing-benchmark) - MIT-licensed verification suite of `25` downloadable open-source 2L/4L KiCad 8/9/10 proof boards verified post-zone-fill (`verify_drc_zero.py --all`), paired with an MIT KiCad plugin (`v1.3.0`), `6` free zero-login browser EE calculators, and `4` interactive hardware explainers.
 
 ### Integrated Circuit
 
