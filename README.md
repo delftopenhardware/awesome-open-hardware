@@ -85,6 +85,7 @@
 * [mesh2cad](https://github.com/emirmrkaljevic/mesh2cad) - A command line tool that converts STL meshes of simple mechanical parts into STEP files and editable parametric CadQuery, OpenSCAD, and FreeCAD scripts.
 * [Ngspice](https://ngspice.sourceforge.io/download.html) - A mixed-signal electronic circuit simulator.
 * [PCB TraceMill](https://github.com/aazriel/pcbtracemill) - A program for milling printed circuit boards on a hobby CNC router, turning Gerber and drill files into G-code with a 3D preview and auto-levelling.
+* [VixWall LED Wall Power & Amp Calculator](https://vixwall.com/tools/led-wall-power-amp-calculator) - Free no-login browser electrical planner for commercial LED displays estimating average/full-white peak kW, 1-phase/3-phase PF 0.90 feeder amps, NEC 125% breaker guidance, and HVAC BTU/hr heat load.
 
 ### Integrated Circuit
 
