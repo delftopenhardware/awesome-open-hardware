@@ -97,6 +97,20 @@
 * [Surfer](https://surfer-project.org/) - An extensible and snappy waveform viewer.
 * [Verilator](https://www.veripool.org/verilator/) - A program for simulating HDL code.
 * [Yosys](https://yosyshq.net/yosys/) - A framework for RTL synthesis.
+* [Xschem](https://github.com/StefanSchippers/xschem) - A schematic editor for integrated circuit design.
+* [Xyce](https://github.com/Xyce/Xyce) - A parallel SPICE-compatible circuit simulator.
+* [VACASK](https://codeberg.org/arpadbuermen/VACASK) - An analog circuit simulator based on Verilog-A device models.
+* [pygmid](https://github.com/dreoilin/pygmid) - A Python toolkit for transistor sizing with the gm/ID method.
+* [Netgen](https://github.com/RTimothyEdwards/netgen) - A netlist comparison tool for layout versus schematic (LVS) checks.
+* [KLayout-PEX](https://github.com/iic-jku/klayout-pex) - A parasitic extraction tool for KLayout.
+* [gdsfactory](https://github.com/gdsfactory/gdsfactory) - A Python library for generating chip layouts.
+* [Qucs-S](https://github.com/ra3xdh/qucs_s) - A circuit simulation environment with an RF emphasis.
+* [openEMS](https://github.com/thliebig/openEMS) - An electromagnetic field solver using the FDTD method.
+* [Palace](https://github.com/awslabs/palace) - A 3D finite element solver for computational electromagnetics.
+* [scikit-rf](https://github.com/scikit-rf/scikit-rf) - A Python package for RF and microwave engineering.
+* [GF180MCU PDK](https://github.com/google/gf180mcu-pdk) - A process design kit for the GlobalFoundries 180 nm process node.
+* [IHP Open PDK](https://github.com/IHP-GmbH/IHP-Open-PDK) - A process design kit for the IHP 130 nm SiGe BiCMOS process.
+* [IIC-OSIC-TOOLS](https://github.com/iic-jku/IIC-OSIC-TOOLS) - An all-in-one container bundling open-source tools and PDKs for analog and digital chip design.
 
 ## Talks
 
