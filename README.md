@@ -20,6 +20,7 @@
 
 ### Automation, Manufacturing, and Robotics
 
+* [BotsTest AI Lab](https://ai.botstest.com/) - Browser-based URDF/MJCF/SDF/USDA/GLB 3D robot inspector and multi-engine closed-loop control simulator (PID, LQR, MPC, ADRC, Impedance) supporting 74 official robot models.
 * [FarmBot](https://farm.bot/pages/open-source) - Automated gardening machine to grow vegetables.
 * [Gearotons M17](https://github.com/tomrodinger/servomotor) - Integrated servomotor with the motor, driver, motion controller and encoder in one NEMA 17 body.
 * [Hacker Fab](https://docs.hackerfab.org/home) - Nanofabrication tools for making integrated circuits.
