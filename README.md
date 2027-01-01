@@ -48,6 +48,7 @@
 * [SlimeVR](https://slimevr.dev) - Full-body tracking sensors for virtual reality and motion capture.
 * [Tiny Film Camera](https://github.com/SuveenE/tiny-film-camera) - Raspberry Pi Zero 2 W digital camera with physical controls, three selectable image filters, and a 3D-printable enclosure.
 * [Winterbloom](https://winterbloom.com) - Eurorack modules; Thea has some stellar design write-ups on her blog.
+* [3D-Printed Wall Shadow Lamp Specs](https://github.com/forestelf/3d-printed-wall-shadow-lamp-specs) - MIT-licensed 15-minute FDM tolerance test 3MF coupons, point-source LED penumbra optics equations, and mutually exclusive Dual-Power: 5V USB Wired (smart-plug ready) or Cordless 3×AAA (rechargeable NiMH / alkaline) wall shadow lamp specifications.
 
 ### Development Boards
 
