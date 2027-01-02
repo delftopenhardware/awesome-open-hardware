@@ -179,6 +179,7 @@
 * [The Journal of Open Hardware](https://openhardware.metajnl.com/) - (JOH) is a peer reviewed open access publication for open hardware research and development.
 * [OSHWA Certification](https://certification.oshwa.org/) - Provides an easy and straightforward way for producers to indicate that their products meet a uniform and well-defined standard for open-source compliance.
 * [HardwareX Journal](https://www.journals.elsevier.com/hardwarex) - An open-access scientific hardware journal.
+* [Cabinet Hardware Center-to-Center Dataset](https://github.com/pullbrass-open/cabinet-hardware-center-to-center-dataset) - Open CC-BY-4.0 tabular dataset and MIT Python validator covering ASME B1.1 (#8-32, 1/4-20) vs ISO 261 (M4, M6) cabinet hardware thread geometry and imperial/metric hole spacings.
 
 ## Related Awesome
 
